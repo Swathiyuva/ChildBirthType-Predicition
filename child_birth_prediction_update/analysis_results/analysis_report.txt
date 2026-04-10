@@ -1,0 +1,97 @@
+DATASET ANALYSIS REPORT
+==================================================
+Generated: 2026-04-01 15:50:02
+Dataset path: C:\Users\CRESCENT\Desktop\child_birth\dataset\cbd.csv
+Number of rows: 6000
+Number of columns: 41
+
+COLUMN TYPES:
+AGE                                          int64
+COUPLE SITUATION                            object
+HEIGHT                                     float64
+WEIGHT                                     float64
+BMI                                        float64
+COUNTRY OF ORIGYN                           object
+MATERNAL EDUCATION                          object
+START ANTENATAL CARRE                       object
+SUBSTANCE ABUSE                             object
+SMOKING                                     object
+CIGARRETTES PER DAY                        float64
+ALCOHOL                                     object
+DAILY ALCOHOL INTAKE                       float64
+KG INCREASED PREGNANCY                       int64
+ART                                         object
+ART MODE                                    object
+AMNIOCENTESIS                               object
+PREVIOUS CESAREAN                           object
+NUMBER OF PREV CESAREAN                      int64
+COMORBIDITY                                 object
+OBSTETRIC RISK                              object
+PREVIOUS TERM PREGNANCIES                    int64
+PREVIOUS PRETERM PREGNANCIES                 int64
+MISCARRIAGES                                 int64
+ALIVE NEW BORNS                              int64
+PARITY                                       int64
+PREINDUCTION                                object
+INDUCTION                                   object
+HOURS ROM BEFORE INDUCTION                   int64
+ANESTHESIA                                  object
+HOURS OF RUPTURED MEMBRANES AT DELIVERY      int64
+GESTAGIONAL AGE                              int64
+CARDIOTOCOGRAPHY                            object
+TYPE OF BIRTH                               object
+EPISIOTOMY                                  object
+TEAR                                         int64
+MEDICAL INDICATION                          object
+EMERGENCY CESAREAN SECTION                  object
+PROGRAMMED CESAREAN SECTION                 object
+RISK_SCORE                                   int64
+DELIVERY_PATTERN                            object
+
+MISSING VALUES:
+                      Missing Count  Missing %
+CIGARRETTES PER DAY            5706       95.1
+DAILY ALCOHOL INTAKE           5700       95.0
+ART MODE                       5658       94.3
+
+NUMERIC SUMMARY (selected percentiles):
+               AGE       HEIGHT       WEIGHT          BMI  CIGARRETTES PER DAY  DAILY ALCOHOL INTAKE  KG INCREASED PREGNANCY  NUMBER OF PREV CESAREAN  PREVIOUS TERM PREGNANCIES  PREVIOUS PRETERM PREGNANCIES  MISCARRIAGES  ALIVE NEW BORNS       PARITY  HOURS ROM BEFORE INDUCTION  HOURS OF RUPTURED MEMBRANES AT DELIVERY  GESTAGIONAL AGE         TEAR   RISK_SCORE
+count  6000.000000  6000.000000  6000.000000  6000.000000           294.000000            300.000000             6000.000000              6000.000000                6000.000000                   6000.000000   6000.000000      6000.000000  6000.000000                 6000.000000                              6000.000000      6000.000000  6000.000000  6000.000000
+mean     31.271500     1.650982    70.124200    25.942973             4.530612              2.030000               11.925667                 1.015167                   1.758833                      0.774000      0.998333         1.758833     2.532833                   19.128333                                37.679167        38.496333     0.131667    75.427667
+std       8.012687     0.086043    11.604235     5.119954             3.142370              0.811147                3.584683                 1.147965                   1.610622                      0.787206      0.811032         1.610622     1.709213                   23.878587                                20.412113         2.282803     0.446875    25.738859
+min      18.000000     1.500000    50.000000    15.460000             0.000000              1.000000                5.000000                 0.000000                   0.000000                      0.000000      0.000000         0.000000     0.000000                    0.000000                                 0.000000        35.000000     0.000000    20.000000
+1%       18.000000     1.500000    50.400000    16.509900             0.000000              1.000000                5.000000                 0.000000                   0.000000                      0.000000      0.000000         0.000000     0.000000                    0.000000                                 1.000000        35.000000     0.000000    21.000000
+5%       19.000000     1.520000    51.900000    18.100000             0.000000              1.000000                6.000000                 0.000000                   0.000000                      0.000000      0.000000         0.000000     0.000000                    0.000000                                 5.000000        35.000000     0.000000    26.000000
+25%      24.000000     1.580000    60.100000    21.950000             2.000000              1.000000                9.000000                 0.000000                   0.000000                      0.000000      0.000000         0.000000     1.000000                    0.000000                                20.000000        37.000000     0.000000    49.000000
+50%      31.000000     1.650000    70.250000    25.730000             4.000000              2.000000               12.000000                 1.000000                   2.000000                      1.000000      1.000000         2.000000     3.000000                    0.000000                                37.000000        38.000000     0.000000    90.000000
+75%      38.000000     1.720000    80.300000    29.480000             7.000000              3.000000               15.000000                 2.000000                   3.000000                      1.000000      2.000000         3.000000     4.000000                   38.000000                                55.000000        40.000000     0.000000    94.000000
+95%      44.000000     1.780000    88.100000    34.930000            10.000000              3.000000               18.000000                 3.000000                   5.000000                      2.000000      2.000000         5.000000     5.000000                   66.000000                                69.000000        42.000000     1.000000    99.000000
+99%      45.000000     1.800000    89.601000    37.650700            10.000000              3.000000               18.000000                 3.000000                   5.000000                      2.000000      2.000000         5.000000     5.000000                   71.000000                                72.000000        42.000000     2.000000   100.000000
+max      45.000000     1.800000    90.000000    39.780000            10.000000              3.000000               18.000000                 3.000000                   5.000000                      2.000000      2.000000         5.000000     5.000000                   72.000000                                72.000000        42.000000     2.000000   100.000000
+
+CATEGORICAL COLUMNS AND UNIQUE VALUE COUNTS:
+COUPLE SITUATION: 2 unique values
+AMNIOCENTESIS: 2 unique values
+SMOKING: 2 unique values
+PROGRAMMED CESAREAN SECTION: 2 unique values
+EPISIOTOMY: 2 unique values
+ART: 2 unique values
+ART MODE: 1 unique values
+DELIVERY_PATTERN: 6 unique values
+PREINDUCTION: 2 unique values
+COMORBIDITY: 2 unique values
+ALCOHOL: 2 unique values
+CARDIOTOCOGRAPHY: 2 unique values
+TYPE OF BIRTH: 6 unique values
+INDUCTION: 2 unique values
+MEDICAL INDICATION: 7 unique values
+START ANTENATAL CARRE: 3 unique values
+ANESTHESIA: 2 unique values
+EMERGENCY CESAREAN SECTION: 2 unique values
+COUNTRY OF ORIGYN: 5 unique values
+OBSTETRIC RISK: 3 unique values
+MATERNAL EDUCATION: 3 unique values
+PREVIOUS CESAREAN: 2 unique values
+SUBSTANCE ABUSE: 2 unique values
+
+END OF REPORT

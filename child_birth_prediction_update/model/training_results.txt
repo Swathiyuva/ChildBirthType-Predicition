@@ -1,0 +1,25 @@
+Random Forest Classifier
+Target: TYPE OF BIRTH
+Classes: ['CES_programmed', 'ESP', 'EUT', 'FORC', 'emergency_c-section', 'vacum']
+Test size: 0.2
+Random state: 42
+Accuracy: 1.0000
+
+Classification Report:
+                     precision    recall  f1-score   support
+
+     CES_programmed       1.00      1.00      1.00       526
+                ESP       1.00      1.00      1.00         3
+                EUT       1.00      1.00      1.00       314
+               FORC       1.00      1.00      1.00        58
+emergency_c-section       1.00      1.00      1.00       271
+              vacum       1.00      1.00      1.00        28
+
+           accuracy                           1.00      1200
+          macro avg       1.00      1.00      1.00      1200
+       weighted avg       1.00      1.00      1.00      1200
+
+
+Feature types:
+Numeric features: ['AGE', 'HEIGHT', 'WEIGHT', 'BMI', 'CIGARRETTES PER DAY', 'DAILY ALCOHOL INTAKE', 'KG INCREASED PREGNANCY', 'NUMBER OF PREV CESAREAN', 'PREVIOUS TERM PREGNANCIES', 'PREVIOUS PRETERM PREGNANCIES', 'MISCARRIAGES', 'ALIVE NEW BORNS', 'PARITY', 'HOURS ROM BEFORE INDUCTION', 'HOURS OF RUPTURED MEMBRANES AT DELIVERY', 'GESTAGIONAL AGE', 'TEAR', 'RISK_SCORE']
+Categorical features: ['COUPLE SITUATION', 'COUNTRY OF ORIGYN', 'MATERNAL EDUCATION', 'START ANTENATAL CARRE', 'SUBSTANCE ABUSE', 'SMOKING', 'ALCOHOL', 'ART', 'ART MODE', 'AMNIOCENTESIS', 'PREVIOUS CESAREAN', 'COMORBIDITY', 'OBSTETRIC RISK', 'PREINDUCTION', 'INDUCTION', 'ANESTHESIA', 'CARDIOTOCOGRAPHY', 'EPISIOTOMY', 'MEDICAL INDICATION', 'EMERGENCY CESAREAN SECTION', 'PROGRAMMED CESAREAN SECTION', 'DELIVERY_PATTERN']
